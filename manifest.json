@@ -1,0 +1,17 @@
+{
+  "name": "QuickEase \u2014 Everything You Need, Just a Click Away!",
+  "short_name": "QuickEase",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#FBFBF5",
+  "theme_color": "#0B2E1A",
+  "description": "Quick-commerce app delivering groceries, electronics, skin care, OTC pharmacy & daily essentials in 10\u201320 minutes.",
+  "icons": [
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
